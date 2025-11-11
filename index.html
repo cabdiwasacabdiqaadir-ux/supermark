@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>SuperMart — Fresh groceries, great prices</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <meta name="description" content="SuperMart - your local online supermarket for fresh produce, pantry staples, and daily deals." />
+    </head>
+    <body class="bg-gradient-to-b from-amber-50 to-green-50 text-gray-800">
+        <!-- Top navigation -->
+        <header class="bg-white/90 backdrop-blur sticky top-0 z-40 shadow-sm">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="flex items-center justify-between h-16">
+                    <a href="#" class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center text-white font-bold">SM</div>
+                        <span class="text-xl font-extrabold text-green-800">SuperMart</span>
+                    </a>
+
+                    <div class="hidden md:flex items-center gap-4 flex-1 px-6">
+                        <label class="flex items-center w-full max-w-2xl bg-white border rounded-lg shadow-sm overflow-hidden">
+                            <input aria-label="Search products" class="flex-1 px-4 py-2 outline-none" placeholder="Search milk, apples, pasta..." />
+                            <button class="px-4 bg-yellow-400 text-yellow-900 font-semibold">Search</button>
+                        </label>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <a class="hidden sm:inline-block text-sm text-gray-600 hover:text-gray-900" href="#">Deals</a>
+                        <a class="hidden sm:inline-block text-sm text-gray-600 hover:text-gray-900" href="#">Stores</a>
+                        <button class="flex items-center gap-2 bg-green-600 text-white px-3 py-2 rounded-md shadow-sm hover:bg-green-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4h-2v2h2v-2zm0 4h-2v2h2v-2zm4-4h-2v2h2v-2zm0 4h-2v2h2v-2zm4-4h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>
+                            Cart <span class="ml-1 bg-white text-green-700 px-2 py-0.5 rounded-md text-xs font-medium">3</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero -->
+        <section class="relative overflow-hidden">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center py-16">
+                    <div>
+                        <h2 class="text-4xl sm:text-5xl font-extrabold text-green-800 leading-tight">Fresh groceries delivered to your door</h2>
+                        <p class="mt-4 text-lg text-gray-700">Daily essentials, fresh produce, and unbeatable weekly deals — all at your fingertips. Fast delivery and contactless pickup available.</p>
+                        <div class="mt-6 flex gap-3">
+                            <a href="#deals" class="inline-flex items-center gap-2 bg-yellow-400 hover:bg-yellow-500 text-yellow-900 font-semibold px-5 py-3 rounded-lg shadow">Shop Weekly Deals</a>
+                            <a href="#shop" class="inline-flex items-center gap-2 border border-green-600 text-green-800 px-5 py-3 rounded-lg hover:bg-green-50">Shop All</a>
+                        </div>
+
+                        <div class="mt-8 grid grid-cols-3 gap-3 sm:max-w-md">
+                            <div class="p-3 bg-white rounded-lg shadow">
+                                <div class="text-xs text-gray-500">Free delivery</div>
+                                <div class="font-semibold text-green-700">On orders $50+</div>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg shadow">
+                                <div class="text-xs text-gray-500">Freshness</div>
+                                <div class="font-semibold text-green-700">Locally sourced</div>
+                            </div>
+                            <div class="p-3 bg-white rounded-lg shadow">
+                                <div class="text-xs text-gray-500">Support</div>
+                                <div class="font-semibold text-green-700">24/7 help</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="bg-gradient-to-tr from-yellow-200 to-green-100 rounded-3xl p-6 shadow-lg">
+                            <img src="https://i.pinimg.com/1200x/14/4a/09/144a0982817a0df60dfda36afcfc4563.jpg" alt="Fresh produce basket" class="w-full rounded-xl object-cover" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+            <h3 class="text-2xl font-bold text-green-800 mb-4">Shop by category</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <a class="bg-white p-4 rounded-lg shadow flex flex-col items-center gap-2 hover:scale-105 transition" href="#">
+                    <div class="text-3xl">🥬</div>
+                    <div class="font-medium">Produce</div>
+                </a>
+                <a class="bg-white p-4 rounded-lg shadow flex flex-col items-center gap-2 hover:scale-105 transition" href="#">
+                    <div class="text-3xl">🥛</div>
+                    <div class="font-medium">Dairy</div>
+                </a>
+                <a class="bg-white p-4 rounded-lg shadow flex flex-col items-center gap-2 hover:scale-105 transition" href="#">
+                    <div class="text-3xl">🍞</div>
+                    <div class="font-medium">Bakery</div>
+                </a>
+                <a class="bg-white p-4 rounded-lg shadow flex flex-col items-center gap-2 hover:scale-105 transition" href="#">
+                    <div class="text-3xl">🥫</div>
+                    <div class="font-medium">Pantry</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Weekly deals -->
+        <section id="deals" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-2xl font-bold text-green-800">This week's deals</h3>
+                <a href="#" class="text-sm text-green-700 font-medium">View all deals →</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img src="https://i.pinimg.com/1200x/e4/7e/29/e47e29c7988c1ab5ee4709741f29f6b6.jpg" alt="Strawberries deal" class="w-full h-40 object-cover" />
+                    <div class="p-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold">Strawberries</h4>
+                                <div class="text-sm text-gray-500">1 box</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-green-700">$3.99</div>
+                                <div class="text-sm text-gray-400 line-through">$5.99</div>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex gap-2">
+                            <button class="flex-1 bg-yellow-400 text-yellow-900 py-2 rounded-md font-semibold">Add</button>
+                            <button class="px-3 py-2 border rounded-md">View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img src="https://i.pinimg.com/736x/65/75/13/6575132c42f0a1e0157581145cb5e65b.jpg" alt="Milk deal" class="w-full h-40 object-cover" />
+                    <div class="p-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold">Organic Milk</h4>
+                                <div class="text-sm text-gray-500">1L</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-green-700">$2.49</div>
+                                <div class="text-sm text-gray-400 line-through">$3.09</div>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex gap-2">
+                            <button class="flex-1 bg-yellow-400 text-yellow-900 py-2 rounded-md font-semibold">Add</button>
+                            <button class="px-3 py-2 border rounded-md">View</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <img src="https://i.pinimg.com/1200x/f0/7e/0d/f07e0de98edfae25bcae5e0128d8e702.jpg" alt="Pasta deal" class="w-full h-40 object-cover" />
+                    <div class="p-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h4 class="font-semibold">Pasta</h4>
+                                <div class="text-sm text-gray-500">500g</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-lg font-bold text-green-700">$1.29</div>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex gap-2">
+                            <button class="flex-1 bg-yellow-400 text-yellow-900 py-2 rounded-md font-semibold">Add</button>
+                            <button class="px-3 py-2 border rounded-md">View</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product grid -->
+        <section id="shop" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="text-2xl font-bold text-green-800">Popular products</h3>
+                <a href="#" class="text-sm text-green-700 font-medium">See more →</a>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Product card (repeat) -->
+                <div class="bg-white rounded-lg shadow overflow-hidden flex flex-col">
+                    <img src="https://i.pinimg.com/1200x/9c/8f/8a/9c8f8a490ecbc5ccd43f2dd5bfa81295.jpg" alt="Bananas" class="w-full h-40 object-cover" />
+                    <div class="p-4 flex-1 flex flex-col">
+                        <div class="flex-1">
+                            <h4 class="font-semibold">Bananas</h4>
+                            <div class="text-sm text-gray-500">1 kg</div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-lg font-bold text-green-700">$1.29</div>
+                            <button class="bg-green-600 text-white px-3 py-2 rounded-md hover:bg-green-700">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden flex flex-col">
+                    <img src="https://i.pinimg.com/736x/eb/23/94/eb23945274044b0342ea4fbb12d3eb32.jpg" alt="Eggs" class="w-full h-40 object-cover" />
+                    <div class="p-4 flex-1 flex flex-col">
+                        <div class="flex-1">
+                            <h4 class="font-semibold">Farm Eggs</h4>
+                            <div class="text-sm text-gray-500">12 pcs</div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-lg font-bold text-green-700">$2.99</div>
+                            <button class="bg-green-600 text-white px-3 py-2 rounded-md hover:bg-green-700">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden flex flex-col">
+                    <img src="https://i.pinimg.com/736x/5c/f0/6f/5cf06f97bf8eba91c907fedb671cae91.jpg" alt="Tomatoes" class="w-full h-40 object-cover" />
+                    <div class="p-4 flex-1 flex flex-col">
+                        <div class="flex-1">
+                            <h4 class="font-semibold">Tomatoes</h4>
+                            <div class="text-sm text-gray-500">500 g</div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-lg font-bold text-green-700">$1.89</div>
+                            <button class="bg-green-600 text-white px-3 py-2 rounded-md hover:bg-green-700">Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden flex flex-col">
+                    <img src="https://i.pinimg.com/736x/ab/60/84/ab6084dffeaf3997653d9124ec01dc85.jpg" alt="Olive oil" class="w-full h-40 object-cover" />
+                    <div class="p-4 flex-1 flex flex-col">
+                        <div class="flex-1">
+                            <h4 class="font-semibold">Olive Oil</h4>
+                            <div class="text-sm text-gray-500">1 L</div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="text-lg font-bold text-green-700">$8.49</div>
+                            <button class="bg-green-600 text-white px-3 py-2 rounded-md hover:bg-green-700">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="bg-green-50 border-t py-10">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+                <h3 class="text-2xl font-bold text-white">Join our newsletter</h3>
+                <p class="mt-2 text-gray-600">Get exclusive offers and weekly meal ideas delivered to your inbox.</p>
+                <form class="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+                    <input aria-label="Email" type="email" placeholder="Enter your email" class="px-4 py-3 rounded-md border w-full sm:w-80" />
+                    <button class="bg-green-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-green-700">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black h-50 border-t mt-12">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-green-600 flex items-center justify-center text-white font-bold">SM</div>
+                        <div>
+                            <div class="font-bold text-white">SuperMart</div>
+                            <div class="text-sm text-white">Fresh groceries, great prices</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="font-semibold mb-2  text-white">Company</div>
+                    <ul class="text-sm text-white space-y-1">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="font-semibold mb-2  text-white">Help</div>
+                    <ul class="text-sm text-white space-y-1">
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="font-semibold mb-2  text-white">Legal</div>
+                    <ul class="text-sm text-white space-y-1">
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-black border-t py-4">
+                <div class="max-w-6xl mx-auto px-4 sm:px-6 text-sm text-white text-center">© 2025 SuperMart. All rights reserved.</div>
+            </div>
+        </footer>
+    </body>
+</html>
